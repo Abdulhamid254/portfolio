@@ -1,10 +1,23 @@
-import { AboutSection } from "./sections/AboutSection";
-
+// biome-ignore assist/source/organizeImports: <explanation>
+import {
+  AboutSection,
+  AchievementsSection,
+  BlogSection,
+  CertificationsSection,
+  ContactSection,
+  EducationSection,
+  ExperienceSection,
+  HeroSection,
+  ProjectsSection,
+  // ServicesSection,
+  SkillsSection,
+  TestimonialsSection,
+} from "@/components/sections";
 async function PortfolioContent() {
   return (
     <>
+      <HeroSection />
       <AboutSection />
-      {/* <HeroSection />
       <TestimonialsSection />
       <SkillsSection />
       <ExperienceSection />
@@ -12,9 +25,9 @@ async function PortfolioContent() {
       <ProjectsSection />
       <CertificationsSection />
       <AchievementsSection />
-      <ServicesSection />
+      {/* <ServicesSection /> */}
       <BlogSection />
-      <ContactSection /> */}
+      <ContactSection />
     </>
   );
 }
