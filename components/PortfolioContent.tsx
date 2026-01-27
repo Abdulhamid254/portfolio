@@ -1,4 +1,4 @@
-// biome-ignore assist/source/organizeImports: <explanation>
+// biome-ignore assist/source/organizeImports: imports are intentionally organized this way
 import {
   AboutSection,
   AchievementsSection,
